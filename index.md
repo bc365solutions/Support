@@ -1,1 +1,1 @@
-https://bc365solutions.github.io/support/
+support@bc365solutions.com
